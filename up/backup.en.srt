@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:04,300
+Back up your family tree and take it along.
+
+2
+00:00:04,450 --> 00:00:13,679
+Your tree lives on your device. Here's how to keep a copy and take it anywhere.
+
+3
+00:00:13,829 --> 00:00:18,349
+The status at the bottom shows where your project is kept.
+
+4
+00:00:18,499 --> 00:00:24,776
+One click saves a backup, with every picture and the whole history.
+
+5
+00:00:24,926 --> 00:00:27,589
+To use your tree elsewhere, export it as GEDCOM.
+
+6
+00:00:27,739 --> 00:00:35,271
+Include the media files, so your photos come along. Leaving them out saves space, but drops the pictures.
+
+7
+00:00:35,421 --> 00:00:41,907
+Optional: leave out living people, for example before you share the file.
+
+8
+00:00:42,057 --> 00:00:46,883
+Backed up, and ready to take along.
+
+9
+00:00:47,033 --> 00:00:55,550
+One file restores everything, on any device. GEDCOM takes your photos along. And if you like, living people stay private.
+
+10
+00:00:55,700 --> 00:00:57,693
+Urahn.
+
+11
+00:00:57,843 --> 00:01:04,117
+Family history that stays with you.
