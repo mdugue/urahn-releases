@@ -1,0 +1,43 @@
+1
+00:00:00,300 --> 00:00:03,067
+Sauvegardez votre arbre et emportez-le.
+
+2
+00:00:03,217 --> 00:00:12,152
+Votre arbre vit sur votre appareil. Voici comment en garder une copie et l’emporter partout.
+
+3
+00:00:12,302 --> 00:00:16,809
+En bas, vous voyez où votre arbre est conservé.
+
+4
+00:00:16,959 --> 00:00:22,995
+Un clic enregistre une sauvegarde, images comprises.
+
+5
+00:00:23,145 --> 00:00:25,798
+Ailleurs, exportez-le en GEDCOM.
+
+6
+00:00:25,948 --> 00:00:33,455
+Joignez les fichiers de médias, et vos photos suivent.
+
+7
+00:00:33,605 --> 00:00:39,841
+En option, excluez les personnes en vie, par exemple avant de partager le fichier.
+
+8
+00:00:39,991 --> 00:00:45,917
+Sauvegardé, et prêt à emporter.
+
+9
+00:00:46,067 --> 00:00:55,250
+Un seul fichier restaure tout, sur n’importe quel appareil. Le GEDCOM emporte vos photos. Et si vous le souhaitez, les personnes en vie restent privées.
+
+10
+00:00:55,400 --> 00:00:58,327
+Urahn.
+
+11
+00:00:58,477 --> 00:01:04,483
+Votre histoire familiale reste chez vous.

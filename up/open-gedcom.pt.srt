@@ -1,0 +1,39 @@
+1
+00:00:00,300 --> 00:00:04,300
+Veja como abrir um arquivo GEDCOM, de graça e sem cadastro.
+
+2
+00:00:04,450 --> 00:00:10,350
+Programas como Ancestry, MyHeritage ou RootsMagic exportam sua árvore assim.
+
+3
+00:00:10,500 --> 00:00:12,370
+Abra o Urahn no navegador.
+
+4
+00:00:12,520 --> 00:00:15,154
+Arraste o arquivo para cá ou use Escolher arquivo.
+
+5
+00:00:15,304 --> 00:00:21,027
+O Urahn mostra o que chegou.
+
+6
+00:00:21,177 --> 00:00:24,603
+E seu projeto está pronto.
+
+7
+00:00:24,753 --> 00:00:34,050
+Aí está sua família. Abra os ramos e explore com calma.
+
+8
+00:00:34,200 --> 00:00:42,717
+Você não precisa de conta nem de assinatura. Seus dados ficam com você. E você pode levar tudo quando quiser.
+
+9
+00:00:42,867 --> 00:00:44,859
+Urahn.
+
+10
+00:00:45,009 --> 00:00:51,283
+Sua história de família fica com você.

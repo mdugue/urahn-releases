@@ -1,0 +1,39 @@
+1
+00:00:00,300 --> 00:00:04,300
+So öffnest du eine GEDCOM-Datei, kostenlos und ohne Anmeldung.
+
+2
+00:00:04,450 --> 00:00:10,350
+Viele Programme wie Ancestry, MyHeritage oder Ahnenblatt geben deinen Stammbaum so heraus.
+
+3
+00:00:10,500 --> 00:00:12,372
+Öffne Urahn im Browser.
+
+4
+00:00:12,522 --> 00:00:15,001
+Zieh die Datei hinein oder wähl sie aus.
+
+5
+00:00:15,151 --> 00:00:20,884
+Urahn zeigt dir, was angekommen ist.
+
+6
+00:00:21,034 --> 00:00:24,453
+Schon ist dein Projekt angelegt.
+
+7
+00:00:24,603 --> 00:00:34,050
+Und da ist deine Familie. Klapp Zweige auf und stöbere in Ruhe.
+
+8
+00:00:34,200 --> 00:00:42,717
+Du brauchst kein Konto und kein Abo. Deine Daten bleiben bei dir. Und alles kannst du jederzeit wieder mitnehmen.
+
+9
+00:00:42,867 --> 00:00:44,859
+Urahn.
+
+10
+00:00:45,009 --> 00:00:51,283
+Familienforschung, die bei dir bleibt.

@@ -1,0 +1,39 @@
+1
+00:00:00,300 --> 00:00:04,300
+Ouvrez un fichier GEDCOM, gratuitement et sans inscription.
+
+2
+00:00:04,450 --> 00:00:10,350
+Des logiciels comme Ancestry, Geneanet ou Heredis exportent ainsi votre arbre.
+
+3
+00:00:10,500 --> 00:00:12,384
+Ouvrez Urahn dans le navigateur.
+
+4
+00:00:12,534 --> 00:00:14,998
+Glissez le fichier ici, ou choisissez-le.
+
+5
+00:00:15,148 --> 00:00:20,877
+Urahn vous montre ce qui est arrivé.
+
+6
+00:00:21,027 --> 00:00:24,499
+Et votre projet est prêt.
+
+7
+00:00:24,649 --> 00:00:34,050
+Voici votre famille. Dépliez les branches et explorez à votre rythme.
+
+8
+00:00:34,200 --> 00:00:42,717
+Pas besoin de compte ni d’abonnement. Vos données restent chez vous. Et vous pouvez tout reprendre, à tout moment.
+
+9
+00:00:42,867 --> 00:00:44,859
+Urahn.
+
+10
+00:00:45,009 --> 00:00:51,283
+Votre histoire familiale reste chez vous.
