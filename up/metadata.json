@@ -1,84 +1,111 @@
 {
-  "open-gedcom": {
-    "music": "\"20 Galaxies (piano edit)\" by JMidiBytes, Pixabay",
-    "en": {
-      "title": "How to Open a GEDCOM File for Free (No Account Needed)",
-      "description": "Got your family tree as a GEDCOM file from Ancestry, MyHeritage, RootsMagic or another program? Here's how to open it in Urahn: free, in your browser, no sign-up.\n\nOpen Urahn: https://app.urahn.app\nMore about Urahn: https://urahn.app/en/\n\n0:00 Where GEDCOM files come from\n0:10 Open the file in Urahn\n0:34 Why Urahn\n\nNo account, no subscription. Your data stays on your device, and you can take it all with you at any time.\n\nThe family in this video is made up.\nMusic: \"20 Galaxies (piano edit)\" by JMidiBytes, via Pixabay\nVoice: synthetic voice\n\n#genealogy #familytree #gedcom",
-      "tags": "gedcom, open gedcom file, gedcom viewer, free gedcom viewer, family tree, genealogy, ancestry export, myheritage export, family tree software, urahn"
-    },
-    "de": {
-      "title": "GEDCOM-Datei öffnen: kostenlos und ohne Konto",
-      "description": "Du hast deinen Stammbaum als GEDCOM-Datei aus Ancestry, MyHeritage, RootsMagic oder einem anderen Programm? So öffnest du sie in Urahn: kostenlos, im Browser, ohne Anmeldung.\n\nUrahn öffnen: https://app.urahn.app\nMehr über Urahn: https://urahn.app\n\n0:00 Woher GEDCOM-Dateien kommen\n0:10 Die Datei in Urahn öffnen\n0:34 Warum Urahn\n\nKein Konto, kein Abo. Deine Daten bleiben auf deinem Gerät, und du kannst jederzeit alles mitnehmen.\n\nDie Familie im Video ist erfunden.\nMusik: \"20 Galaxies (piano edit)\" von JMidiBytes, über Pixabay\nStimme: synthetische Stimme\n\n#ahnenforschung #stammbaum #gedcom",
-      "tags": "gedcom, gedcom datei öffnen, ged datei öffnen, gedcom viewer kostenlos, stammbaum programm, ahnenforschung, stammbaum, ancestry export, myheritage export, urahn"
-    },
-    "es": {
-      "title": "Cómo abrir un archivo GEDCOM gratis y sin cuenta",
-      "description": "¿Tienes tu árbol genealógico en un archivo GEDCOM de Ancestry, MyHeritage, RootsMagic u otro programa? Así lo abres en Urahn: gratis, en el navegador y sin registrarte.\n\nAbrir Urahn: https://app.urahn.app\nMás sobre Urahn: https://urahn.app/en/\n\n0:00 De dónde vienen los archivos GEDCOM\n0:10 Abrir el archivo en Urahn\n0:34 Por qué Urahn\n\nSin cuenta ni suscripción. Tus datos se quedan en tu dispositivo y puedes llevártelos cuando quieras.\n\nLa familia del vídeo es inventada.\nMúsica: \"20 Galaxies (piano edit)\" de JMidiBytes, vía Pixabay\nVoz: voz sintética\n\n#genealogia #arbolgenealogico #gedcom",
-      "tags": "gedcom, abrir archivo gedcom, visor gedcom gratis, archivo ged, árbol genealógico, genealogía, programa de genealogía, exportar ancestry, myheritage, urahn"
-    },
-    "fr": {
-      "title": "Ouvrir un fichier GEDCOM gratuitement, sans compte",
-      "description": "Vous avez votre arbre généalogique dans un fichier GEDCOM venu d'Ancestry, de MyHeritage, de Geneanet ou d'un autre logiciel ? Voici comment l'ouvrir dans Urahn : gratuitement, dans le navigateur, sans inscription.\n\nOuvrir Urahn : https://app.urahn.app\nEn savoir plus : https://urahn.app/en/\n\n0:00 D'où viennent les fichiers GEDCOM\n0:10 Ouvrir le fichier dans Urahn\n0:34 Pourquoi Urahn\n\nNi compte, ni abonnement. Vos données restent sur votre appareil, et vous pouvez tout emporter à tout moment.\n\nLa famille de cette vidéo est fictive.\nMusique : « 20 Galaxies (piano edit) » de JMidiBytes, via Pixabay\nVoix : voix de synthèse\n\n#genealogie #arbregenealogique #gedcom",
-      "tags": "gedcom, ouvrir fichier gedcom, lecteur gedcom gratuit, fichier ged, arbre généalogique, généalogie, logiciel de généalogie, export geneanet, export ancestry, urahn"
-    },
-    "pt": {
-      "title": "Como abrir um arquivo GEDCOM de graça e sem conta",
-      "description": "Você tem sua árvore genealógica num arquivo GEDCOM do Ancestry, MyHeritage, FamilySearch ou de outro programa? Veja como abrir no Urahn: de graça, no navegador, sem cadastro.\n\nAbrir o Urahn: https://app.urahn.app\nSaiba mais: https://urahn.app/en/\n\n0:00 De onde vêm os arquivos GEDCOM\n0:10 Abrir o arquivo no Urahn\n0:34 Por que o Urahn\n\nSem conta e sem assinatura. Seus dados ficam no seu dispositivo, e você pode levar tudo quando quiser.\n\nA família do vídeo é fictícia.\nMúsica: \"20 Galaxies (piano edit)\" de JMidiBytes, via Pixabay\nVoz: voz sintética\n\n#genealogia #arvoregenealogica #gedcom",
-      "tags": "gedcom, abrir arquivo gedcom, visualizador gedcom grátis, arquivo ged, árvore genealógica, genealogia, programa de genealogia, exportar ancestry, familysearch, urahn"
-    }
+ "open-gedcom": {
+  "music": "\"20 Galaxies (piano edit)\" by JMidiBytes, Pixabay",
+  "en": {
+   "title": "How to Open a GEDCOM File for Free (No Account Needed)",
+   "description": "Got your family tree as a GEDCOM file from Ancestry, MyHeritage, RootsMagic or another program? Here's how to open it in Urahn: free, in your browser, no sign-up.\n\nOpen Urahn: https://app.urahn.app\nMore about Urahn: https://urahn.app/en/\n\n0:00 Where GEDCOM files come from\n0:10 Open the file in Urahn\n0:34 Why Urahn\n\nNo account, no subscription. Your data stays on your device, and you can take it all with you at any time.\n\nThe family in this video is made up.\nMusic: \"20 Galaxies (piano edit)\" by JMidiBytes, via Pixabay\nVoice: synthetic voice\n\n#genealogy #familytree #gedcom",
+   "tags": "gedcom, open gedcom file, gedcom viewer, free gedcom viewer, family tree, genealogy, ancestry export, myheritage export, family tree software, urahn"
   },
-  "kinship": {
-    "en": {
-      "title": "How Are We Related? Find Any Relationship in Your Family Tree",
-      "description": "Second cousin, great-uncle, brother-in-law? Choose two people in your family tree, and Urahn names the relationship and shows every path between them.\n\nOpen Urahn: https://app.urahn.app\nMore about Urahn: https://urahn.app/en/\n\n0:00 Choose two people\n0:17 The relationship and the path\n0:30 Distant relatives\n0:47 Why Urahn\n\nBy blood, by marriage or as step relatives. Free, no account, and your data stays on your device.\n\nThe family in this video is made up.\nMusic: \"Lo-fi\" by ZephiraMusic, via Pixabay\nVoice: synthetic voice\n\n#genealogy #familytree #relationshipcalculator",
-      "tags": "relationship calculator, how are we related, cousin calculator, second cousin, kinship calculator, family relationship chart, genealogy, family tree, urahn"
-    },
-    "de": {
-      "title": "Wie sind wir verwandt? Verwandtschaftsgrad im Stammbaum finden",
-      "description": "Cousin zweiten Grades, Großonkel, Schwager? Wähl zwei Personen in deinem Stammbaum, und Urahn nennt die richtige Bezeichnung und zeigt jeden Weg zwischen den beiden.\n\nUrahn öffnen: https://app.urahn.app\nMehr über Urahn: https://urahn.app\n\n0:00 Zwei Personen wählen\n0:17 Bezeichnung und Weg\n0:30 Entfernte Verwandte\n0:47 Warum Urahn\n\nBlutsverwandt, verschwägert oder über Stiefeltern. Kostenlos, ohne Konto, und deine Daten bleiben auf deinem Gerät.\n\nDie Familie im Video ist erfunden.\nMusik: \"Lo-fi\" von ZephiraMusic, über Pixabay\nStimme: synthetische Stimme\n\n#ahnenforschung #stammbaum #verwandtschaft",
-      "tags": "verwandtschaftsgrad, verwandtschaftsrechner, wie sind wir verwandt, cousin zweiten grades, großonkel, verwandtschaftsgrad berechnen, ahnenforschung, stammbaum, urahn"
-    },
-    "es": {
-      "title": "¿Qué parentesco tenemos? Descúbrelo en tu árbol genealógico",
-      "description": "¿Primo segundo, tío abuelo, cuñado? Elige dos personas de tu árbol genealógico y Urahn te dice el parentesco exacto y cada camino que las une.\n\nAbrir Urahn: https://app.urahn.app\nMás sobre Urahn: https://urahn.app/en/\n\n0:00 Elegir dos personas\n0:17 El parentesco y el camino\n0:30 Parientes lejanos\n0:47 Por qué Urahn\n\nPor sangre, por matrimonio o como parientes políticos. Gratis, sin cuenta, y tus datos se quedan en tu dispositivo.\n\nLa familia del vídeo es inventada.\nMúsica: \"Lo-fi\" de ZephiraMusic, vía Pixabay\nVoz: voz sintética\n\n#genealogia #arbolgenealogico #parentesco",
-      "tags": "calculadora de parentesco, qué parentesco tenemos, grados de parentesco, primo segundo, tío abuelo, árbol genealógico, genealogía, urahn"
-    },
-    "fr": {
-      "title": "Quel lien de parenté ? Trouvez-le dans votre arbre généalogique",
-      "description": "Cousin issu de germain, grand-oncle, beau-frère ? Choisissez deux personnes dans votre arbre, et Urahn donne le lien de parenté exact et chaque chemin entre elles.\n\nOuvrir Urahn : https://app.urahn.app\nEn savoir plus : https://urahn.app/en/\n\n0:00 Choisir deux personnes\n0:17 Le lien et le chemin\n0:30 Parents éloignés\n0:47 Pourquoi Urahn\n\nPar le sang, par alliance ou par une famille recomposée. Gratuit, sans compte, et vos données restent sur votre appareil.\n\nLa famille de cette vidéo est fictive.\nMusique : « Lo-fi » de ZephiraMusic, via Pixabay\nVoix : voix de synthèse\n\n#genealogie #arbregenealogique #parente",
-      "tags": "calcul lien de parenté, lien de parenté, degré de parenté, cousin issu de germain, grand-oncle, arbre généalogique, généalogie, urahn"
-    },
-    "pt": {
-      "title": "Qual é o nosso parentesco? Descubra na sua árvore genealógica",
-      "description": "Primo de segundo grau, tio-avô, cunhado? Escolha duas pessoas na sua árvore genealógica, e o Urahn diz o parentesco certo e mostra cada caminho entre elas.\n\nAbrir o Urahn: https://app.urahn.app\nSaiba mais: https://urahn.app/en/\n\n0:00 Escolher duas pessoas\n0:17 O parentesco e o caminho\n0:30 Parentes distantes\n0:47 Por que o Urahn\n\nPor sangue, por casamento ou por padrasto e madrasta. De graça, sem conta, e seus dados ficam no seu dispositivo.\n\nA família do vídeo é fictícia.\nMúsica: \"Lo-fi\" de ZephiraMusic, via Pixabay\nVoz: voz sintética\n\n#genealogia #arvoregenealogica #parentesco",
-      "tags": "calculadora de parentesco, grau de parentesco, qual o nosso parentesco, primo de segundo grau, tio-avô, árvore genealógica, genealogia, urahn"
-    }
+  "de": {
+   "title": "GEDCOM-Datei öffnen: kostenlos und ohne Konto",
+   "description": "Du hast deinen Stammbaum als GEDCOM-Datei aus Ancestry, MyHeritage, RootsMagic oder einem anderen Programm? So öffnest du sie in Urahn: kostenlos, im Browser, ohne Anmeldung.\n\nUrahn öffnen: https://app.urahn.app\nMehr über Urahn: https://urahn.app\n\n0:00 Woher GEDCOM-Dateien kommen\n0:10 Die Datei in Urahn öffnen\n0:34 Warum Urahn\n\nKein Konto, kein Abo. Deine Daten bleiben auf deinem Gerät, und du kannst jederzeit alles mitnehmen.\n\nDie Familie im Video ist erfunden.\nMusik: \"20 Galaxies (piano edit)\" von JMidiBytes, über Pixabay\nStimme: synthetische Stimme\n\n#ahnenforschung #stammbaum #gedcom",
+   "tags": "gedcom, gedcom datei öffnen, ged datei öffnen, gedcom viewer kostenlos, stammbaum programm, ahnenforschung, stammbaum, ancestry export, myheritage export, urahn"
   },
-  "backup": {
-    "en": {
-      "title": "How to Back Up Your Family Tree and Export It as GEDCOM",
-      "description": "Your family tree in Urahn lives on your own device. Here's how to save a backup in one click, and how to export your tree as GEDCOM with your photos.\n\nOpen Urahn: https://app.urahn.app\nMore about Urahn: https://urahn.app/en/\n\n0:00 Keep a copy, take it anywhere\n0:12 Save a backup\n0:23 Export as GEDCOM\n0:46 Why Urahn\n\nOne file restores everything, on any device. GEDCOM takes your photos along, and living people can stay private.\n\nThe family in this video is made up.\nMusic: \"Lo-fi Music\" by Blesksound, via Pixabay\nVoice: synthetic voice\n\n#genealogy #familytree #gedcom",
-      "tags": "backup family tree, export gedcom, gedcom export, family tree backup, move family tree, genealogy software, family tree, urahn"
-    },
-    "de": {
-      "title": "Stammbaum sichern und als GEDCOM exportieren",
-      "description": "Dein Stammbaum liegt in Urahn auf deinem eigenen Gerät. So sicherst du ihn mit einem Klick und exportierst ihn als GEDCOM, mit deinen Fotos.\n\nUrahn öffnen: https://app.urahn.app\nMehr über Urahn: https://urahn.app\n\n0:00 Eine Kopie für überallhin\n0:12 Sicherung speichern\n0:23 Als GEDCOM exportieren\n0:46 Warum Urahn\n\nEine Datei stellt alles wieder her, auf jedem Gerät. GEDCOM nimmt deine Fotos mit, und lebende Personen können privat bleiben.\n\nDie Familie im Video ist erfunden.\nMusik: \"Lo-fi Music\" von Blesksound, über Pixabay\nStimme: synthetische Stimme\n\n#ahnenforschung #stammbaum #gedcom",
-      "tags": "stammbaum sichern, gedcom export, stammbaum exportieren, gedcom datei erstellen, stammbaum backup, ahnenforschung programm, stammbaum, urahn"
-    },
-    "es": {
-      "title": "Cómo hacer una copia de tu árbol genealógico y exportarlo a GEDCOM",
-      "description": "Tu árbol genealógico en Urahn vive en tu propio dispositivo. Así guardas una copia de seguridad con un clic y lo exportas a GEDCOM con tus fotos.\n\nAbrir Urahn: https://app.urahn.app\nMás sobre Urahn: https://urahn.app/en/\n\n0:00 Una copia para llevar a cualquier parte\n0:12 Guardar una copia de seguridad\n0:23 Exportar a GEDCOM\n0:46 Por qué Urahn\n\nUn solo archivo lo restaura todo, en cualquier dispositivo. GEDCOM se lleva tus fotos, y las personas vivas pueden quedar en privado.\n\nLa familia del vídeo es inventada.\nMúsica: \"Lo-fi Music\" de Blesksound, vía Pixabay\nVoz: voz sintética\n\n#genealogia #arbolgenealogico #gedcom",
-      "tags": "copia de seguridad árbol genealógico, exportar gedcom, gedcom, guardar árbol genealógico, programa de genealogía, árbol genealógico, genealogía, urahn"
-    },
-    "fr": {
-      "title": "Sauvegarder votre arbre généalogique et l'exporter en GEDCOM",
-      "description": "Dans Urahn, votre arbre généalogique reste sur votre propre appareil. Voici comment le sauvegarder en un clic et l'exporter en GEDCOM avec vos photos.\n\nOuvrir Urahn : https://app.urahn.app\nEn savoir plus : https://urahn.app/en/\n\n0:00 Une copie à emporter partout\n0:12 Enregistrer une sauvegarde\n0:23 Exporter en GEDCOM\n0:46 Pourquoi Urahn\n\nUn seul fichier restaure tout, sur n'importe quel appareil. Le GEDCOM emporte vos photos, et les personnes vivantes peuvent rester privées.\n\nLa famille de cette vidéo est fictive.\nMusique : « Lo-fi Music » de Blesksound, via Pixabay\nVoix : voix de synthèse\n\n#genealogie #arbregenealogique #gedcom",
-      "tags": "sauvegarder arbre généalogique, exporter gedcom, export gedcom, sauvegarde généalogie, logiciel de généalogie, arbre généalogique, généalogie, urahn"
-    },
-    "pt": {
-      "title": "Como fazer backup da sua árvore genealógica e exportar em GEDCOM",
-      "description": "No Urahn, sua árvore genealógica fica no seu próprio dispositivo. Veja como fazer um backup com um clique e exportar em GEDCOM com suas fotos.\n\nAbrir o Urahn: https://app.urahn.app\nSaiba mais: https://urahn.app/en/\n\n0:00 Uma cópia para levar a qualquer lugar\n0:12 Fazer um backup\n0:23 Exportar em GEDCOM\n0:46 Por que o Urahn\n\nUm único arquivo restaura tudo, em qualquer dispositivo. O GEDCOM leva suas fotos, e as pessoas vivas podem ficar privadas.\n\nA família do vídeo é fictícia.\nMúsica: \"Lo-fi Music\" de Blesksound, via Pixabay\nVoz: voz sintética\n\n#genealogia #arvoregenealogica #gedcom",
-      "tags": "backup árvore genealógica, exportar gedcom, gedcom, salvar árvore genealógica, programa de genealogia, árvore genealógica, genealogia, urahn"
-    }
+  "es": {
+   "title": "Cómo abrir un archivo GEDCOM gratis y sin cuenta",
+   "description": "¿Tienes tu árbol genealógico en un archivo GEDCOM de Ancestry, MyHeritage, RootsMagic u otro programa? Así lo abres en Urahn: gratis, en el navegador y sin registrarte.\n\nAbrir Urahn: https://app.urahn.app\nMás sobre Urahn: https://urahn.app/en/\n\n0:00 De dónde vienen los archivos GEDCOM\n0:10 Abrir el archivo en Urahn\n0:34 Por qué Urahn\n\nSin cuenta ni suscripción. Tus datos se quedan en tu dispositivo y puedes llevártelos cuando quieras.\n\nLa familia del vídeo es inventada.\nMúsica: \"20 Galaxies (piano edit)\" de JMidiBytes, vía Pixabay\nVoz: voz sintética\n\n#genealogia #arbolgenealogico #gedcom",
+   "tags": "gedcom, abrir archivo gedcom, visor gedcom gratis, archivo ged, árbol genealógico, genealogía, programa de genealogía, exportar ancestry, myheritage, urahn"
+  },
+  "fr": {
+   "title": "Ouvrir un fichier GEDCOM gratuitement, sans compte",
+   "description": "Vous avez votre arbre généalogique dans un fichier GEDCOM venu d'Ancestry, de MyHeritage, de Geneanet ou d'un autre logiciel ? Voici comment l'ouvrir dans Urahn : gratuitement, dans le navigateur, sans inscription.\n\nOuvrir Urahn : https://app.urahn.app\nEn savoir plus : https://urahn.app/en/\n\n0:00 D'où viennent les fichiers GEDCOM\n0:10 Ouvrir le fichier dans Urahn\n0:34 Pourquoi Urahn\n\nNi compte, ni abonnement. Vos données restent sur votre appareil, et vous pouvez tout emporter à tout moment.\n\nLa famille de cette vidéo est fictive.\nMusique : « 20 Galaxies (piano edit) » de JMidiBytes, via Pixabay\nVoix : voix de synthèse\n\n#genealogie #arbregenealogique #gedcom",
+   "tags": "gedcom, ouvrir fichier gedcom, lecteur gedcom gratuit, fichier ged, arbre généalogique, généalogie, logiciel de généalogie, export geneanet, export ancestry, urahn"
+  },
+  "pt": {
+   "title": "Como abrir um arquivo GEDCOM de graça e sem conta",
+   "description": "Você tem sua árvore genealógica num arquivo GEDCOM do Ancestry, MyHeritage, FamilySearch ou de outro programa? Veja como abrir no Urahn: de graça, no navegador, sem cadastro.\n\nAbrir o Urahn: https://app.urahn.app\nSaiba mais: https://urahn.app/en/\n\n0:00 De onde vêm os arquivos GEDCOM\n0:10 Abrir o arquivo no Urahn\n0:34 Por que o Urahn\n\nSem conta e sem assinatura. Seus dados ficam no seu dispositivo, e você pode levar tudo quando quiser.\n\nA família do vídeo é fictícia.\nMúsica: \"20 Galaxies (piano edit)\" de JMidiBytes, via Pixabay\nVoz: voz sintética\n\n#genealogia #arvoregenealogica #gedcom",
+   "tags": "gedcom, abrir arquivo gedcom, visualizador gedcom grátis, arquivo ged, árvore genealógica, genealogia, programa de genealogia, exportar ancestry, familysearch, urahn"
   }
+ },
+ "kinship": {
+  "en": {
+   "title": "How Are We Related? Find Any Relationship in Your Family Tree",
+   "description": "Second cousin, great-uncle, brother-in-law? Choose two people in your family tree, and Urahn names the relationship and shows every path between them.\n\nOpen Urahn: https://app.urahn.app\nMore about Urahn: https://urahn.app/en/\n\n0:00 Choose two people\n0:17 The relationship and the path\n0:30 Distant relatives\n0:47 Why Urahn\n\nBy blood, by marriage or as step relatives. Free, no account, and your data stays on your device.\n\nThe family in this video is made up.\nMusic: \"Lo-fi\" by ZephiraMusic, via Pixabay\nVoice: synthetic voice\n\n#genealogy #familytree #relationshipcalculator",
+   "tags": "relationship calculator, how are we related, cousin calculator, second cousin, kinship calculator, family relationship chart, genealogy, family tree, urahn"
+  },
+  "de": {
+   "title": "Wie sind wir verwandt? Verwandtschaftsgrad im Stammbaum finden",
+   "description": "Cousin zweiten Grades, Großonkel, Schwager? Wähl zwei Personen in deinem Stammbaum, und Urahn nennt die richtige Bezeichnung und zeigt jeden Weg zwischen den beiden.\n\nUrahn öffnen: https://app.urahn.app\nMehr über Urahn: https://urahn.app\n\n0:00 Zwei Personen wählen\n0:17 Bezeichnung und Weg\n0:30 Entfernte Verwandte\n0:47 Warum Urahn\n\nBlutsverwandt, verschwägert oder über Stiefeltern. Kostenlos, ohne Konto, und deine Daten bleiben auf deinem Gerät.\n\nDie Familie im Video ist erfunden.\nMusik: \"Lo-fi\" von ZephiraMusic, über Pixabay\nStimme: synthetische Stimme\n\n#ahnenforschung #stammbaum #verwandtschaft",
+   "tags": "verwandtschaftsgrad, verwandtschaftsrechner, wie sind wir verwandt, cousin zweiten grades, großonkel, verwandtschaftsgrad berechnen, ahnenforschung, stammbaum, urahn"
+  },
+  "es": {
+   "title": "¿Qué parentesco tenemos? Descúbrelo en tu árbol genealógico",
+   "description": "¿Primo segundo, tío abuelo, cuñado? Elige dos personas de tu árbol genealógico y Urahn te dice el parentesco exacto y cada camino que las une.\n\nAbrir Urahn: https://app.urahn.app\nMás sobre Urahn: https://urahn.app/en/\n\n0:00 Elegir dos personas\n0:17 El parentesco y el camino\n0:30 Parientes lejanos\n0:47 Por qué Urahn\n\nPor sangre, por matrimonio o como parientes políticos. Gratis, sin cuenta, y tus datos se quedan en tu dispositivo.\n\nLa familia del vídeo es inventada.\nMúsica: \"Lo-fi\" de ZephiraMusic, vía Pixabay\nVoz: voz sintética\n\n#genealogia #arbolgenealogico #parentesco",
+   "tags": "calculadora de parentesco, qué parentesco tenemos, grados de parentesco, primo segundo, tío abuelo, árbol genealógico, genealogía, urahn"
+  },
+  "fr": {
+   "title": "Quel lien de parenté ? Trouvez-le dans votre arbre généalogique",
+   "description": "Cousin issu de germain, grand-oncle, beau-frère ? Choisissez deux personnes dans votre arbre, et Urahn donne le lien de parenté exact et chaque chemin entre elles.\n\nOuvrir Urahn : https://app.urahn.app\nEn savoir plus : https://urahn.app/en/\n\n0:00 Choisir deux personnes\n0:17 Le lien et le chemin\n0:30 Parents éloignés\n0:47 Pourquoi Urahn\n\nPar le sang, par alliance ou par une famille recomposée. Gratuit, sans compte, et vos données restent sur votre appareil.\n\nLa famille de cette vidéo est fictive.\nMusique : « Lo-fi » de ZephiraMusic, via Pixabay\nVoix : voix de synthèse\n\n#genealogie #arbregenealogique #parente",
+   "tags": "calcul lien de parenté, lien de parenté, degré de parenté, cousin issu de germain, grand-oncle, arbre généalogique, généalogie, urahn"
+  },
+  "pt": {
+   "title": "Qual é o nosso parentesco? Descubra na sua árvore genealógica",
+   "description": "Primo de segundo grau, tio-avô, cunhado? Escolha duas pessoas na sua árvore genealógica, e o Urahn diz o parentesco certo e mostra cada caminho entre elas.\n\nAbrir o Urahn: https://app.urahn.app\nSaiba mais: https://urahn.app/en/\n\n0:00 Escolher duas pessoas\n0:17 O parentesco e o caminho\n0:30 Parentes distantes\n0:47 Por que o Urahn\n\nPor sangue, por casamento ou por padrasto e madrasta. De graça, sem conta, e seus dados ficam no seu dispositivo.\n\nA família do vídeo é fictícia.\nMúsica: \"Lo-fi\" de ZephiraMusic, via Pixabay\nVoz: voz sintética\n\n#genealogia #arvoregenealogica #parentesco",
+   "tags": "calculadora de parentesco, grau de parentesco, qual o nosso parentesco, primo de segundo grau, tio-avô, árvore genealógica, genealogia, urahn"
+  }
+ },
+ "backup": {
+  "en": {
+   "title": "How to Back Up Your Family Tree and Export It as GEDCOM",
+   "description": "Your family tree in Urahn lives on your own device. Here's how to save a backup in one click, and how to export your tree as GEDCOM with your photos.\n\nOpen Urahn: https://app.urahn.app\nMore about Urahn: https://urahn.app/en/\n\n0:00 Keep a copy, take it anywhere\n0:12 Save a backup\n0:23 Export as GEDCOM\n0:46 Why Urahn\n\nOne file restores everything, on any device. GEDCOM takes your photos along, and living people can stay private.\n\nThe family in this video is made up.\nMusic: \"Lo-fi Music\" by Blesksound, via Pixabay\nVoice: synthetic voice\n\n#genealogy #familytree #gedcom",
+   "tags": "backup family tree, export gedcom, gedcom export, family tree backup, move family tree, genealogy software, family tree, urahn"
+  },
+  "de": {
+   "title": "Stammbaum sichern und als GEDCOM exportieren",
+   "description": "Dein Stammbaum liegt in Urahn auf deinem eigenen Gerät. So sicherst du ihn mit einem Klick und exportierst ihn als GEDCOM, mit deinen Fotos.\n\nUrahn öffnen: https://app.urahn.app\nMehr über Urahn: https://urahn.app\n\n0:00 Eine Kopie für überallhin\n0:12 Sicherung speichern\n0:23 Als GEDCOM exportieren\n0:46 Warum Urahn\n\nEine Datei stellt alles wieder her, auf jedem Gerät. GEDCOM nimmt deine Fotos mit, und lebende Personen können privat bleiben.\n\nDie Familie im Video ist erfunden.\nMusik: \"Lo-fi Music\" von Blesksound, über Pixabay\nStimme: synthetische Stimme\n\n#ahnenforschung #stammbaum #gedcom",
+   "tags": "stammbaum sichern, gedcom export, stammbaum exportieren, gedcom datei erstellen, stammbaum backup, ahnenforschung programm, stammbaum, urahn"
+  },
+  "es": {
+   "title": "Cómo hacer una copia de tu árbol genealógico y exportarlo a GEDCOM",
+   "description": "Tu árbol genealógico en Urahn vive en tu propio dispositivo. Así guardas una copia de seguridad con un clic y lo exportas a GEDCOM con tus fotos.\n\nAbrir Urahn: https://app.urahn.app\nMás sobre Urahn: https://urahn.app/en/\n\n0:00 Una copia para llevar a cualquier parte\n0:12 Guardar una copia de seguridad\n0:23 Exportar a GEDCOM\n0:46 Por qué Urahn\n\nUn solo archivo lo restaura todo, en cualquier dispositivo. GEDCOM se lleva tus fotos, y las personas vivas pueden quedar en privado.\n\nLa familia del vídeo es inventada.\nMúsica: \"Lo-fi Music\" de Blesksound, vía Pixabay\nVoz: voz sintética\n\n#genealogia #arbolgenealogico #gedcom",
+   "tags": "copia de seguridad árbol genealógico, exportar gedcom, gedcom, guardar árbol genealógico, programa de genealogía, árbol genealógico, genealogía, urahn"
+  },
+  "fr": {
+   "title": "Sauvegarder votre arbre généalogique et l'exporter en GEDCOM",
+   "description": "Dans Urahn, votre arbre généalogique reste sur votre propre appareil. Voici comment le sauvegarder en un clic et l'exporter en GEDCOM avec vos photos.\n\nOuvrir Urahn : https://app.urahn.app\nEn savoir plus : https://urahn.app/en/\n\n0:00 Une copie à emporter partout\n0:12 Enregistrer une sauvegarde\n0:23 Exporter en GEDCOM\n0:46 Pourquoi Urahn\n\nUn seul fichier restaure tout, sur n'importe quel appareil. Le GEDCOM emporte vos photos, et les personnes vivantes peuvent rester privées.\n\nLa famille de cette vidéo est fictive.\nMusique : « Lo-fi Music » de Blesksound, via Pixabay\nVoix : voix de synthèse\n\n#genealogie #arbregenealogique #gedcom",
+   "tags": "sauvegarder arbre généalogique, exporter gedcom, export gedcom, sauvegarde généalogie, logiciel de généalogie, arbre généalogique, généalogie, urahn"
+  },
+  "pt": {
+   "title": "Como fazer backup da sua árvore genealógica e exportar em GEDCOM",
+   "description": "No Urahn, sua árvore genealógica fica no seu próprio dispositivo. Veja como fazer um backup com um clique e exportar em GEDCOM com suas fotos.\n\nAbrir o Urahn: https://app.urahn.app\nSaiba mais: https://urahn.app/en/\n\n0:00 Uma cópia para levar a qualquer lugar\n0:12 Fazer um backup\n0:23 Exportar em GEDCOM\n0:46 Por que o Urahn\n\nUm único arquivo restaura tudo, em qualquer dispositivo. O GEDCOM leva suas fotos, e as pessoas vivas podem ficar privadas.\n\nA família do vídeo é fictícia.\nMúsica: \"Lo-fi Music\" de Blesksound, via Pixabay\nVoz: voz sintética\n\n#genealogia #arvoregenealogica #gedcom",
+   "tags": "backup árvore genealógica, exportar gedcom, gedcom, salvar árvore genealógica, programa de genealogia, árvore genealógica, genealogia, urahn"
+  }
+ },
+ "views": {
+  "en": {
+   "title": "Family Tree, Fan Chart or Pedigree? Three Ways to Look at Your Ancestors",
+   "description": "Same family, three pictures. The family tree shows parents, partners and children together, the fan chart puts all ancestors in one circle, and the pedigree lines them up generation by generation. Click anyone and they move to the center, in every view.\n\nOpen Urahn: https://app.urahn.app\nMore about Urahn: https://urahn.app/en/\n\n0:00 Tree, fan chart and pedigree\n0:23 Someone else at the center\n0:35 Why Urahn\n\nFree, no account, and your data stays on your device.\n\nThe family in this video is made up.\nMusic: \"Lo-fi Chill\" by Kulakovka, via Pixabay\nVoice: synthetic voice\n\n#genealogy #familytree #fanchart",
+   "tags": "fan chart, pedigree chart, family tree view, ancestor chart, family tree software, genealogy, family tree, free family tree, urahn"
+  },
+  "de": {
+   "title": "Stammbaum, Fächer oder Ahnentafel? Drei Blicke auf deine Vorfahren",
+   "description": "Eine Familie, drei Bilder. Der Stammbaum zeigt Eltern, Partner und Kinder zusammen, der Fächer legt alle Vorfahren in einen Kreis, und die Ahnentafel ordnet sie Generation für Generation. Ein Klick auf eine Person, und sie steht im Mittelpunkt, in jeder Ansicht.\n\nUrahn öffnen: https://app.urahn.app\nMehr über Urahn: https://urahn.app\n\n0:00 Stammbaum, Fächer und Ahnentafel\n0:23 Eine andere Person im Mittelpunkt\n0:35 Warum Urahn\n\nKostenlos, ohne Konto, und deine Daten bleiben auf deinem Gerät.\n\nDie Familie im Video ist erfunden.\nMusik: \"Lo-fi Chill\" von Kulakovka, über Pixabay\nStimme: synthetische Stimme\n\n#ahnenforschung #stammbaum #ahnentafel",
+   "tags": "ahnentafel, fächer stammbaum, stammbaum ansicht, vorfahren, stammbaum programm, ahnenforschung, stammbaum, stammbaum kostenlos, urahn"
+  },
+  "es": {
+   "title": "¿Árbol, abanico o ascendencia? Tres formas de ver a tu familia",
+   "description": "Una familia, tres imágenes. El árbol muestra padres, parejas e hijos juntos, el abanico reúne a todos los antepasados en un círculo y la ascendencia los ordena generación por generación. Haz clic en cualquier persona y pasa al centro, en todas las vistas.\n\nAbrir Urahn: https://app.urahn.app\nMás sobre Urahn: https://urahn.app/en/\n\n0:00 Árbol, abanico y ascendencia\n0:23 Otra persona en el centro\n0:35 Por qué Urahn\n\nGratis, sin cuenta, y tus datos se quedan en tu dispositivo.\n\nLa familia del video es inventada.\nMúsica: \"Lo-fi Chill\" de Kulakovka, vía Pixabay\nVoz: voz sintética\n\n#genealogia #arbolgenealogico #antepasados",
+   "tags": "árbol genealógico, abanico genealógico, ascendencia, antepasados, programa árbol genealógico, genealogía, árbol genealógico gratis, urahn"
+  },
+  "fr": {
+   "title": "Arbre, éventail ou ascendance ? Trois façons de voir votre famille",
+   "description": "Une famille, trois images. L'arbre montre parents, conjoints et enfants ensemble, l'éventail réunit tous les ancêtres dans un cercle, et l'ascendance les range génération par génération. Cliquez sur n'importe quelle personne : elle passe au centre, dans chaque vue.\n\nOuvrir Urahn : https://app.urahn.app\nEn savoir plus : https://urahn.app/en/\n\n0:00 Arbre, éventail et ascendance\n0:23 Une autre personne au centre\n0:35 Pourquoi Urahn\n\nGratuit, sans compte, et vos données restent sur votre appareil.\n\nLa famille de la vidéo est fictive.\nMusique : « Lo-fi Chill » de Kulakovka, via Pixabay\nVoix : voix de synthèse\n\n#genealogie #arbregenealogique #ancetres",
+   "tags": "arbre généalogique, éventail généalogique, ascendance, ancêtres, logiciel généalogie, généalogie, arbre généalogique gratuit, urahn"
+  },
+  "pt": {
+   "title": "Árvore, leque ou ascendência? Três jeitos de ver sua família",
+   "description": "Uma família, três imagens. A árvore mostra pais, parceiros e filhos juntos, o leque reúne todos os antepassados num círculo e a ascendência organiza tudo geração por geração. Clique em qualquer pessoa e ela vai para o centro, em todas as visões.\n\nAbrir o Urahn: https://app.urahn.app\nMais sobre o Urahn: https://urahn.app/en/\n\n0:00 Árvore, leque e ascendência\n0:23 Outra pessoa no centro\n0:35 Por que o Urahn\n\nGrátis, sem conta, e seus dados ficam no seu dispositivo.\n\nA família do vídeo é inventada.\nMúsica: \"Lo-fi Chill\" de Kulakovka, via Pixabay\nVoz: voz sintética\n\n#genealogia #arvoregenealogica #antepassados",
+   "tags": "árvore genealógica, leque genealógico, ascendência, antepassados, programa árvore genealógica, genealogia, árvore genealógica grátis, urahn"
+  }
+ }
 }
